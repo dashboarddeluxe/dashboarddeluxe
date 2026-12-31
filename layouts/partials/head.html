@@ -1,0 +1,23 @@
+<head>
+  {{ with resources.Get "js/theme-init.js" | minify | fingerprint }}
+    <script
+      src="{{ .RelPermalink }}"
+      {{ if not hugo.IsDevelopment }}integrity="{{ .Data.Integrity }}" crossorigin="anonymous"{{ end }}
+    ></script>
+  {{ end }}
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#5c8fd6" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="describedby" href="/llms.txt" type="text/markdown" />
+  <title>
+    {{- .Site.Title -}}
+    {{- with .Title }}{{ if ne . $.Site.Title }} | {{ . }}{{ end }}{{ end -}}
+  </title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
+  <link rel="preload" href="/fonts/inter/InterVariable.woff2" as="font" type="font/woff2" crossorigin />
+  {{ with (templates.Defer (dict "key" "global")) }}
+    {{ partial "css.html" . }}
+  {{ end }}
+</head>
