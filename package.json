@@ -1,6 +1,6 @@
 {
   "name": "dashboard-deluxe-2",
-  "description": "Dashboard Deluxe 2 - Hugo + Tailwind link dashboard",
+  "description": "Dashboard Deluxe - Hugo + Tailwind link dashboard",
   "version": "4.0.0",
   "license": "MIT",
   "scripts": {

@@ -1,4 +1,4 @@
-# Dashboard Deluxe 2
+# Dashboard Deluxe
 
 > Personal link launcher: one scrollable page of categorized shortcuts with fuzzy keyboard search (`/`), recent links, and dark/light theme. Built with Hugo and Tailwind CSS v4.
 

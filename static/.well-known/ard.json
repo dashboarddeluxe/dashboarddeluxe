@@ -2,7 +2,7 @@
   "entries": [
     {
       "identifier": "urn:air:dd2.netlify.app:dashboard",
-      "displayName": "Dashboard Deluxe 2",
+      "displayName": "Dashboard Deluxe",
       "type": "text/html",
       "url": "https://dd-3.netlify.app/",
       "representativeQueries": [
