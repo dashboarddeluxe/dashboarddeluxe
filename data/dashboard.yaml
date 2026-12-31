@@ -612,7 +612,6 @@ sections:
     - title: "The Esoteric Order of Gamers"
       url: "https://www.orderofgamers.com/games/"
       hidden: false
-    links:
     - title: "PNP Board Games"
       url: "https://www.boardgamer.ru/forum/index.php?action=unread"
       hidden: true
